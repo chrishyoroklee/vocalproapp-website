@@ -58,3 +58,12 @@ html {
 .animate-float {
   animation: float 4s ease-in-out infinite;
 }
+
+/* Hide scrollbar for screenshot carousel */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
