@@ -7,6 +7,8 @@ const screenshots = [
   { src: "/screenshots/range.jpg", alt: "Personalize exercises to your vocal range" },
   { src: "/screenshots/profile.jpg", alt: "Track streaks, progress, and practice history" },
   { src: "/screenshots/reminders.jpg", alt: "Stay consistent with daily reminders" },
+  { src: "/screenshots/welcome.jpg", alt: "Personalized onboarding for your practice goals" },
+  { src: "/screenshots/favorites.jpg", alt: "Save your favorite exercises for quick access" },
 ];
 
 export default function AppScreenshots() {

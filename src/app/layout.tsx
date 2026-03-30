@@ -11,6 +11,10 @@ export const metadata: Metadata = {
   title: "VocalPro — Daily Vocal Exercises & Training",
   description:
     "Build consistent vocal practice habits with curated exercises, customizable warm-up routines, and progress tracking. Free on the App Store.",
+  icons: {
+    icon: "/favicon.png",
+    apple: "/app-icon.png",
+  },
   keywords: [
     "vocal exercises",
     "singing practice",
