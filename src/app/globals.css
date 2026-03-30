@@ -30,7 +30,7 @@ html {
 
 /* Gradient background utility */
 .bg-brand-gradient {
-  background: linear-gradient(135deg, var(--color-gradient-pink), var(--color-gradient-purple), var(--color-gradient-amber));
+  background-image: linear-gradient(135deg, var(--color-gradient-pink), var(--color-gradient-purple), var(--color-gradient-amber));
 }
 
 /* Fade-in animation for scroll reveals */
